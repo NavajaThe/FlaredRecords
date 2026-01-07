@@ -1,0 +1,45 @@
+services:
+  setup:
+    image: navaja/flared-records:latest
+    user: "root"
+    volumes:
+      - .:/target
+    command: >
+      sh -c "
+        echo 'Starting setup...';
+        mkdir -p /target/pb_data;
+        if [ -f /pb/nginx.conf ]; then
+          cp /pb/nginx.conf /target/nginx.conf && echo '[OK] nginx.conf extracted.';
+        fi;
+        if [ ! -f /target/pb_data/data.db ]; then
+          cp -r /pb/pb_data/. /target/pb_data/ && echo '[OK] DB started.';
+        fi;
+        chown -R 1000:1000 /target/pb_data /target/nginx.conf 2>/dev/null || true;
+        echo 'Setup completed.';
+      "
+
+  app:
+    image: navaja/flared-records:latest
+    container_name: flared-records-app
+    depends_on:
+      setup:
+        condition: service_completed_successfully
+    expose:
+      - "8080"
+    volumes:
+      - ./pb_data:/pb/pb_data
+    restart: unless-stopped
+
+  proxy:
+    image: nginx:alpine
+    container_name: flared_proxy
+    depends_on:
+      setup:
+        condition: service_completed_successfully
+    ports:
+      - "8089:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+    sysctls:
+      - net.ipv4.ip_unprivileged_port_start=0
+    restart: unless-stopped

@@ -1,0 +1,652 @@
+{
+    "@@locale": "es",
+    "appTitle": "Flared Records",
+    "@appTitle": {
+        "description": "The main name of the application"
+    },
+    "dashboard": "Panel de Control",
+    "@dashboard": {
+        "description": "Title for the main overview dashboard"
+    },
+    "records": "Registros",
+    "@records": {
+        "description": "Navigation label for the DNS records section"
+    },
+    "providers": "Proveedores",
+    "@providers": {
+        "description": "Navigation label for the DNS account providers section"
+    },
+    "logs": "Bitácoras",
+    "@logs": {
+        "description": "Navigation label for the system logs section"
+    },
+    "users": "Usuarios",
+    "@users": {
+        "description": "Navigation label for the user management section"
+    },
+    "editProfile": "Editar Perfil",
+    "@editProfile": {
+        "description": "Action text to edit the user profile"
+    },
+    "selectTheme": "Tema",
+    "@selectTheme": {
+        "description": "Dropdown or menu label to change the app theme"
+    },
+    "selectLanguage": "Idioma",
+    "@selectLanguage": {
+        "description": "Dropdown or menu label to change the app language"
+    },
+    "lightTheme": "Claro",
+    "@lightTheme": {
+        "description": "Label for the light visual theme"
+    },
+    "darkTheme": "Oscuro",
+    "@darkTheme": {
+        "description": "Label for the dark visual theme"
+    },
+    "selectThemeMode": "Seleccionar Modo de Tema",
+    "@selectThemeMode": {
+        "description": "Title for the theme selection dialog"
+    },
+    "dnsProviders": "Proveedores de DNS",
+    "@dnsProviders": {
+        "description": "Title for the DNS providers section"
+    },
+    "addProvider": "Agregar Proveedor",
+    "@addProvider": {
+        "description": "Button text to add a new DNS provider"
+    },
+    "editProvider": "Editar Proveedor",
+    "@editProvider": {
+        "description": "Title for the dialog when editing an existing provider"
+    },
+    "name": "Nombre",
+    "@name": {
+        "description": "Label for the provider name field/column"
+    },
+    "email": "Correo electrónico",
+    "@email": {
+        "description": "Standard label for email address fields"
+    },
+    "proxied": "Con Proxy",
+    "@proxied": {
+        "description": "Label indicating if a record is behind a proxy"
+    },
+    "created": "Creado",
+    "@created": {
+        "description": "Column header for creation timestamps"
+    },
+    "actions": "Acciones",
+    "@actions": {
+        "description": "Header for table columns containing action buttons like edit/delete"
+    },
+    "save": "Guardar",
+    "@save": {
+        "description": "Generic save button text"
+    },
+    "cancel": "Cancelar",
+    "@cancel": {
+        "description": "Generic cancel button text"
+    },
+    "confirmDelete": "Eliminar",
+    "@confirmDelete": {
+        "description": "Button text to confirm a deletion"
+    },
+    "deleteConfirmationQuery": "¿Estás seguro de que deseas eliminar \"{name}\"?",
+    "@deleteConfirmationQuery": {
+        "description": "Confirmation message before deleting an item",
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "noProvidersFound": "No se encontraron proveedores.",
+    "@noProvidersFound": {
+        "description": "Empty state message for the providers list"
+    },
+    "error": "Error: {message}",
+    "@error": {
+        "description": "Generic error message format",
+        "placeholders": {
+            "message": {
+                "type": "String"
+            }
+        }
+    },
+    "providerNameHint": "Nombre del proveedor (ej. Cloudflare)",
+    "@providerNameHint": {
+        "description": "Placeholder text for the provider name input"
+    },
+    "cloudflareEmail": "Correo de Cloudflare",
+    "@cloudflareEmail": {
+        "description": "Label for Cloudflare login email"
+    },
+    "globalApiKey": "Clave API Global",
+    "@globalApiKey": {
+        "description": "Label for the Cloudflare global API key"
+    },
+    "cloudflareProxied": "Cloudflare Proxied",
+    "@cloudflareProxied": {
+        "description": "Setting label for Cloudflare proxy status"
+    },
+    "orangeCloudStatus": "Nube Naranja ON/OFF",
+    "@orangeCloudStatus": {
+        "description": "Toggle description for Cloudflare proxying"
+    },
+    "logsTitle": "Bitácoras del Sistema",
+    "@logsTitle": {
+        "description": "Title for the system logs section"
+    },
+    "logsSubtitle": "Actividades y eventos recientes del sistema",
+    "@logsSubtitle": {
+        "description": "Subtitle explaining the logs section"
+    },
+    "searchLogsHint": "Buscar bitácoras...",
+    "@searchLogsHint": {
+        "description": "Hint text in the log search bar"
+    },
+    "noLogsFound": "No se encontraron bitácoras.",
+    "@noLogsFound": {
+        "description": "Message shown when no logs match filters"
+    },
+    "systemTime": "Hora del Sistema",
+    "@systemTime": {
+        "description": "Label for the current server or system time"
+    },
+    "activeMonitoring": "Monitoreo Activo",
+    "@activeMonitoring": {
+        "description": "Label indicating system is currently monitoring changes"
+    },
+    "serviceActive": "SERVICIO ACTIVO",
+    "@serviceActive": {
+        "description": "Status badge text for an active service"
+    },
+    "servicePaused": "SERVICIO PAUSADO",
+    "@servicePaused": {
+        "description": "Status badge text for a paused service"
+    },
+    "online": "EN LÍNEA",
+    "@online": {
+        "description": "Indicator that a service or record is reachable"
+    },
+    "stopped": "DETENIDO",
+    "@stopped": {
+        "description": "Indicator that a service has been manually halted"
+    },
+    "addRecord": "Agregar Registro",
+    "@addRecord": {
+        "description": "Button text to add a new DNS record"
+    },
+    "internetCheck": "Prueba de Internet",
+    "@internetCheck": {
+        "description": "Label for the internet connectivity check process"
+    },
+    "apiPushSync": "Sincronización API",
+    "@apiPushSync": {
+        "description": "Label for the API synchronization process"
+    },
+    "noRecordsFound": "No se encontraron registros DNS.",
+    "@noRecordsFound": {
+        "description": "Empty state message for the DNS records list"
+    },
+    "noIp": "Sin IP",
+    "@noIp": {
+        "description": "Shown when an IP address cannot be resolved"
+    },
+    "unknown": "Desconocido",
+    "@unknown": {
+        "description": "Generic label for missing or unresolved data"
+    },
+    "updateInterval": "Intervalo de Verificación",
+    "@updateInterval": {
+        "description": "Setting label for the time between sync checks"
+    },
+    "minutes": "Minutos",
+    "@minutes": {
+        "description": "Unit label for time in minutes"
+    },
+    "update": "Actualizar",
+    "@update": {
+        "description": "Generic update action button text"
+    },
+    "everyMinutes": "Cada {count} min",
+    "@everyMinutes": {
+        "description": "Displays the frequency of updates",
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
+    "syncAll": "Sincronizar Todo",
+    "@syncAll": {
+        "description": "Action text to synchronize all records at once"
+    },
+    "sync": "Sincronizar",
+    "@sync": {
+        "description": "Generic sync action text"
+    },
+    "allrightsreserved": "Todos los derechos reservados",
+    "@allrightsreserved": {
+        "description": "Standard footer copyright text"
+    },
+    "dnsRecordsTitle": "Registros DNS",
+    "@dnsRecordsTitle": {
+        "description": "Main title for the records panel"
+    },
+    "dnsRecordsSubtitle": "Administrar hostnames agrupados por Zona y Proveedor",
+    "@dnsRecordsSubtitle": {
+        "description": "Subtitle for the records panel"
+    },
+    "manageZones": "Administrar Zonas",
+    "@manageZones": {
+        "description": "Button text to open zone management dialog"
+    },
+    "addRecordTooltip": "Agregar nuevo registro DNS",
+    "@addRecordTooltip": {
+        "description": "Tooltip text for the add record button"
+    },
+    "addZoneTooltip": "Agregar nueva Zona",
+    "@addZoneTooltip": {
+        "description": "Tooltip text for the add zone button"
+    },
+    "cloudflare": "Cloudflare",
+    "@cloudflare": {
+        "description": "Name of the Cloudflare provider"
+    },
+    "namecheap": "Namecheap",
+    "@namecheap": {
+        "description": "Name of the Namecheap provider"
+    },
+    "soon": "Próximamente",
+    "@soon": {
+        "description": "Label indicating a feature is coming in the future"
+    },
+    "unassignedZone": "Zona no asignada",
+    "@unassignedZone": {
+        "description": "Label for records not linked to a specific domain zone"
+    },
+    "cloudflareZonesManagement": "Gestión de Zonas de Cloudflare",
+    "@cloudflareZonesManagement": {
+        "description": "Title for the zone CRUD dialog"
+    },
+    "addNewZone": "Agregar Nueva Zona",
+    "@addNewZone": {
+        "description": "Text to trigger the add zone flow"
+    },
+    "close": "Cerrar",
+    "@close": {
+        "description": "Standard close button text"
+    },
+    "addZone": "Agregar Zona",
+    "@addZone": {
+        "description": "Button text to save a new zone"
+    },
+    "editZone": "Editar Zona",
+    "@editZone": {
+        "description": "Title for editing an existing zone"
+    },
+    "domainNameLabel": "Nombre de Dominio",
+    "@domainNameLabel": {
+        "description": "Label for the domain name input"
+    },
+    "cloudflareZoneIdLabel": "ID de Zona de Cloudflare",
+    "@cloudflareZoneIdLabel": {
+        "description": "Label for the Cloudflare Zone ID input"
+    },
+    "hostnamesLinked": "{count, plural, =1{1 hostname vinculado a esta zona} other{{count} hostnames vinculados a esta zona}}",
+    "@hostnamesLinked": {
+        "description": "Pluralized count of hostnames within a zone",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "cfIdLabel": "ID de CF",
+    "@cfIdLabel": {
+        "description": "Abbreviated label for Cloudflare ID"
+    },
+    "accountLabel": "Cuenta",
+    "@accountLabel": {
+        "description": "Label for the provider account linked to a record"
+    },
+    "addCloudflareRecord": "Agregar Registro Cloudflare",
+    "@addCloudflareRecord": {
+        "description": "Title for the add Cloudflare record dialog"
+    },
+    "editCloudflareRecord": "Editar Registro Cloudflare",
+    "@editCloudflareRecord": {
+        "description": "Title for editing a Cloudflare record"
+    },
+    "providerLabel": "Proveedor",
+    "@providerLabel": {
+        "description": "General label for a service provider"
+    },
+    "zoneLabel": "Zona",
+    "@zoneLabel": {
+        "description": "General label for a domain zone"
+    },
+    "hostnameLabel": "Hostname",
+    "@hostnameLabel": {
+        "description": "Label for the hostname/subdomain input"
+    },
+    "dnsRecordIdLabel": "ID de Registro DNS",
+    "@dnsRecordIdLabel": {
+        "description": "Label for the specific DNS record ID"
+    },
+    "deleteRecordConfirmation": "¿Eliminar registro {hostname}?",
+    "@deleteRecordConfirmation": {
+        "description": "Confirmation question before deleting a DNS record",
+        "placeholders": {
+            "hostname": {
+                "type": "String"
+            }
+        }
+    },
+    "dnsProvidersSubtitle": "Administra tus cuentas vinculadas por tipo de proveedor",
+    "@dnsProvidersSubtitle": {
+        "description": "Subtitle for the providers management panel"
+    },
+    "proxyLabel": "Proxy",
+    "@proxyLabel": {
+        "description": "Short label for proxy status"
+    },
+    "onLabel": "ENCENDIDO",
+    "@onLabel": {
+        "description": "Generic label for active/on status"
+    },
+    "offLabel": "APAGADO",
+    "@offLabel": {
+        "description": "Generic label for inactive/off status"
+    },
+    "edit": "Editar",
+    "@edit": {
+        "description": "Standard edit action text"
+    },
+    "delete": "Eliminar",
+    "@delete": {
+        "description": "Standard delete action text"
+    },
+    "providerTypeLabel": "Tipo de Proveedor",
+    "@providerTypeLabel": {
+        "description": "Label for the type of DNS provider (e.g. Cloudflare)"
+    },
+    "accountNameLabel": "Nombre de la Cuenta",
+    "@accountNameLabel": {
+        "description": "Label for the user's custom name for an account"
+    },
+    "apiEmailLabel": "Correo API / Login",
+    "@apiEmailLabel": {
+        "description": "Label for the API authentication email"
+    },
+    "apiKeyLabel": "Clave API / Token",
+    "@apiKeyLabel": {
+        "description": "Label for the API authentication token"
+    },
+    "defaultProxyLabel": "Proxy Predeterminado",
+    "@defaultProxyLabel": {
+        "description": "Label for the default proxy toggle"
+    },
+    "deleteProviderConfirmation": "¿Eliminar cuenta {name}?",
+    "@deleteProviderConfirmation": {
+        "description": "Confirmation message before deleting a provider account",
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "copySelected": "Copiar Seleccionados",
+    "@copySelected": {
+        "description": "Action text to copy selected logs to clipboard"
+    },
+    "logsSelectedCount": "{count, plural, =1{1 entrada seleccionada} other{{count} entradas seleccionadas}}",
+    "@logsSelectedCount": {
+        "description": "Message showing how many logs are currently selected",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "logsCopiedToClipboard": "{count, plural, =1{1 entrada copiada al portapapeles} other{{count} entradas copiadas al portapapeles}}",
+    "@logsCopiedToClipboard": {
+        "description": "Success message when logs are copied",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "notLoggedIn": "Sin sesión iniciada",
+    "@notLoggedIn": {
+        "description": "Status text when no user is authenticated"
+    },
+    "logout": "Cerrar sesión",
+    "@logout": {
+        "description": "Standard logout action text"
+    },
+    "login": "Iniciar sesión",
+    "@login": {
+        "description": "Standard login action text"
+    },
+    "systemDefault": "Predeterminado del Sistema",
+    "@systemDefault": {
+        "description": "Label for following the operating system theme or language"
+    },
+    "searchLanguageHint": "Buscar idioma...",
+    "@searchLanguageHint": {
+        "description": "Placeholder text for language search"
+    },
+    "noLanguagesFound": "No se encontraron idiomas",
+    "@noLanguagesFound": {
+        "description": "Empty state for language search results"
+    },
+    "accountSettings": "Configuración de la Cuenta",
+    "@accountSettings": {
+        "description": "Title for the user profile settings page"
+    },
+    "nicknameLabel": "Apodo",
+    "@nicknameLabel": {
+        "description": "Label for the user display name field"
+    },
+    "nicknameRequired": "El apodo es obligatorio",
+    "@nicknameRequired": {
+        "description": "Error message when nickname field is empty"
+    },
+    "emailLabel": "Correo electrónico",
+    "@emailLabel": {
+        "description": "Label for the user email field in profile"
+    },
+    "saveChanges": "Guardar Cambios",
+    "@saveChanges": {
+        "description": "Button text to save profile modifications"
+    },
+    "profileUpdated": "¡Perfil actualizado con éxito!",
+    "@profileUpdated": {
+        "description": "Success message after saving profile changes"
+    },
+    "security": "Seguridad",
+    "@security": {
+        "description": "Title for the security and password section"
+    },
+    "changePassword": "Cambiar Contraseña",
+    "@changePassword": {
+        "description": "Action text to initiate password update"
+    },
+    "currentPasswordLabel": "Contraseña Actual",
+    "@currentPasswordLabel": {
+        "description": "Label for verifying current password"
+    },
+    "newPasswordLabel": "Nueva Contraseña",
+    "@newPasswordLabel": {
+        "description": "Label for the new password input"
+    },
+    "confirmNewPasswordLabel": "Confirmar Nueva Contraseña",
+    "@confirmNewPasswordLabel": {
+        "description": "Label to re-enter new password"
+    },
+    "passwordsDoNotMatch": "Las contraseñas no coinciden",
+    "@passwordsDoNotMatch": {
+        "description": "Error message when password confirmation fails"
+    },
+    "passwordRequired": "Ingresa tu contraseña actual para realizar cambios",
+    "@passwordRequired": {
+        "description": "Requirement text for the password field"
+    },
+    "passwordChangedLogout": "Contraseña cambiada con éxito. Por seguridad, inicia sesión de nuevo.",
+    "@passwordChangedLogout": {
+        "description": "Notice that the user has been logged out after password update"
+    },
+    "errorTitle": "Error",
+    "@errorTitle": {
+        "description": "Generic title for error alerts"
+    },
+    "usersManagementTitle": "Gestión de Usuarios",
+    "@usersManagementTitle": {
+        "description": "Main title for the admin users panel"
+    },
+    "usersManagementSubtitle": "Todos los usuarios registrados tienen acceso total de administrador",
+    "@usersManagementSubtitle": {
+        "description": "Subtitle for the admin users panel"
+    },
+    "registerUser": "Registrar Usuario",
+    "@registerUser": {
+        "description": "Button text to register a new system admin"
+    },
+    "noUsersRegistered": "No hay usuarios registrados.",
+    "@noUsersRegistered": {
+        "description": "Empty state for the users list"
+    },
+    "verifyIdentity": "Verificar Identidad",
+    "@verifyIdentity": {
+        "description": "Title for the re-authentication dialog"
+    },
+    "adminPasswordRequired": "Ingresa tu contraseña de administrador para proceder con esta acción sensible.",
+    "@adminPasswordRequired": {
+        "description": "Instructions for the re-auth dialog"
+    },
+    "invalidCredentials": "Credenciales inválidas. Acción abortada.",
+    "@invalidCredentials": {
+        "description": "Error message when re-authentication fails"
+    },
+    "verify": "Verificar",
+    "@verify": {
+        "description": "Button text to submit identity verification"
+    },
+    "registerNewUser": "Registrar Nuevo Usuario",
+    "@registerNewUser": {
+        "description": "Title for the user registration dialog"
+    },
+    "fullNameLabel": "Nombre Completo",
+    "@fullNameLabel": {
+        "description": "Label for the user's full name"
+    },
+    "initialPasswordLabel": "Contraseña Inicial",
+    "@initialPasswordLabel": {
+        "description": "Label for setting the password of a new user"
+    },
+    "newUserNote": "Nota: Los nuevos usuarios podrán iniciar sesión inmediatamente con permisos de administrador.",
+    "@newUserNote": {
+        "description": "Disclaimer text in user registration dialog"
+    },
+    "register": "Registrar",
+    "@register": {
+        "description": "Action text to finalize registration"
+    },
+    "cannotDeleteLastUser": "No se puede eliminar al último usuario. Se debe mantener el acceso.",
+    "@cannotDeleteLastUser": {
+        "description": "Security error preventing the deletion of the only admin"
+    },
+    "confirmRemoveUser": "¿Estás seguro de que deseas eliminar el acceso para {name}?",
+    "@confirmRemoveUser": {
+        "description": "Confirmation question before deleting a user",
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "noEmail": "Sin correo proporcionado",
+    "@noEmail": {
+        "description": "Fallback text when email is missing"
+    },
+    "passwordLabel": "Contraseña",
+    "@passwordLabel": {
+        "description": "Generic label for password fields"
+    },
+    "noName": "Sin nombre proporcionado",
+    "@noName": {
+        "description": "Fallback text when user name is missing"
+    },
+    "setupSuperuser": "Configurar Superusuario",
+    "@setupSuperuser": {
+        "description": "Title for the first-time setup registration screen"
+    },
+    "firstAccountSubtitle": "Crea tu primera cuenta para gestionar el DNS.",
+    "@firstAccountSubtitle": {
+        "description": "Subtitle for the first-time setup screen"
+    },
+    "adminAccountCreated": "¡Cuenta administrativa creada!",
+    "@adminAccountCreated": {
+        "description": "Success snackbar message after first-time setup"
+    },
+    "invalidDataRegistration": "Datos inválidos. Asegúrate de que el nombre de usuario y correo sean únicos.",
+    "@invalidDataRegistration": {
+        "description": "Error message for invalid user registration data"
+    },
+    "serverError": "Error del servidor",
+    "@serverError": {
+        "description": "Generic label for errors originating on the server"
+    },
+    "passwordTooShort": "Mínimo 8 caracteres",
+    "@passwordTooShort": {
+        "description": "Validation error for short passwords"
+    },
+    "finishSetup": "Finalizar Configuración",
+    "@finishSetup": {
+        "description": "Final button text on the setup screen"
+    },
+    "fieldRequired": "Este campo es obligatorio",
+    "@fieldRequired": {
+        "description": "Standard validation error for empty required fields"
+    },
+    "identityLabel": "Usuario o Correo",
+    "@identityLabel": {
+        "description": "Label for the login identity input"
+    },
+    "serverUnreachable": "Servidor inaccesible. Revisa tu conexión.",
+    "@serverUnreachable": {
+        "description": "Error message when the PocketBase server cannot be contacted"
+    },
+    "apiErrorTitle": "Error al conectar con la API de Flared Records.",
+    "@apiErrorTitle": {
+        "description": "Main heading for the full-screen API error state"
+    },
+    "apiErrorSubtitle": "Tenemos problemas para contactar al servidor. Revisa tu conexión a internet y asegúrate de que el servidor API esté funcionando.",
+    "@apiErrorSubtitle": {
+        "description": "Detailed explanation for the API error state"
+    },
+    "tryAgain": "Intentar de nuevo",
+    "@tryAgain": {
+        "description": "Button text to retry a failed operation or reload the app"
+    },
+    "notFoundTitle": "404 - Página no encontrada",
+    "@notFoundTitle": {
+        "description": "Heading for the 404 error page"
+    },
+    "notFoundSubtitle": "¡Ups! La página que buscas no existe o ha sido movida.",
+    "@notFoundSubtitle": {
+        "description": "Explanation text for the 404 error page"
+    },
+    "goToHome": "Ir al Inicio",
+    "@goToHome": {
+        "description": "Action text to return to the dashboard root"
+    },
+    "goBack": "Regresar",
+    "@goBack": {
+        "description": "Action text to return to the previous screen"
+    }
+}

@@ -1,0 +1,652 @@
+{
+    "@@locale": "en",
+    "appTitle": "Flared Records",
+    "@appTitle": {
+        "description": "The main name of the application"
+    },
+    "dashboard": "Dashboard",
+    "@dashboard": {
+        "description": "Title for the main overview dashboard"
+    },
+    "records": "Records",
+    "@records": {
+        "description": "Navigation label for the DNS records section"
+    },
+    "providers": "Providers",
+    "@providers": {
+        "description": "Navigation label for the DNS account providers section"
+    },
+    "logs": "Logs",
+    "@logs": {
+        "description": "Navigation label for the system logs section"
+    },
+    "users": "Users",
+    "@users": {
+        "description": "Navigation label for the user management section"
+    },
+    "editProfile": "Edit Profile",
+    "@editProfile": {
+        "description": "Action text to edit the user profile"
+    },
+    "selectTheme": "Theme",
+    "@selectTheme": {
+        "description": "Dropdown or menu label to change the app theme"
+    },
+    "selectLanguage": "Language",
+    "@selectLanguage": {
+        "description": "Dropdown or menu label to change the app language"
+    },
+    "lightTheme": "Light",
+    "@lightTheme": {
+        "description": "Label for the light visual theme"
+    },
+    "darkTheme": "Dark",
+    "@darkTheme": {
+        "description": "Label for the dark visual theme"
+    },
+    "selectThemeMode": "Select Theme Mode",
+    "@selectThemeMode": {
+        "description": "Title for the theme selection dialog"
+    },
+    "dnsProviders": "DNS Providers",
+    "@dnsProviders": {
+        "description": "Title for the DNS providers section"
+    },
+    "addProvider": "Add Provider",
+    "@addProvider": {
+        "description": "Button text to add a new DNS provider"
+    },
+    "editProvider": "Edit Provider",
+    "@editProvider": {
+        "description": "Title for the dialog when editing an existing provider"
+    },
+    "name": "Name",
+    "@name": {
+        "description": "Label for the provider name field/column"
+    },
+    "email": "Email",
+    "@email": {
+        "description": "Standard label for email address fields"
+    },
+    "proxied": "Proxied",
+    "@proxied": {
+        "description": "Label indicating if a record is behind a proxy"
+    },
+    "created": "Created",
+    "@created": {
+        "description": "Column header for creation timestamps"
+    },
+    "actions": "Actions",
+    "@actions": {
+        "description": "Header for table columns containing action buttons like edit/delete"
+    },
+    "save": "Save",
+    "@save": {
+        "description": "Generic save button text"
+    },
+    "cancel": "Cancel",
+    "@cancel": {
+        "description": "Generic cancel button text"
+    },
+    "confirmDelete": "Delete",
+    "@confirmDelete": {
+        "description": "Button text to confirm a deletion"
+    },
+    "deleteConfirmationQuery": "Are you sure you want to delete \"{name}\"?",
+    "@deleteConfirmationQuery": {
+        "description": "Confirmation message before deleting an item",
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "noProvidersFound": "No providers found.",
+    "@noProvidersFound": {
+        "description": "Empty state message for the providers list"
+    },
+    "error": "Error: {message}",
+    "@error": {
+        "description": "Generic error message format",
+        "placeholders": {
+            "message": {
+                "type": "String"
+            }
+        }
+    },
+    "providerNameHint": "Provider Name (e.g. Cloudflare)",
+    "@providerNameHint": {
+        "description": "Placeholder text for the provider name input"
+    },
+    "cloudflareEmail": "Cloudflare Email",
+    "@cloudflareEmail": {
+        "description": "Label for Cloudflare login email"
+    },
+    "globalApiKey": "Global API Key",
+    "@globalApiKey": {
+        "description": "Label for the Cloudflare global API key"
+    },
+    "cloudflareProxied": "Cloudflare Proxied",
+    "@cloudflareProxied": {
+        "description": "Setting label for Cloudflare proxy status"
+    },
+    "orangeCloudStatus": "Orange Cloud ON/OFF",
+    "@orangeCloudStatus": {
+        "description": "Toggle description for Cloudflare proxying"
+    },
+    "logsTitle": "System Logs",
+    "@logsTitle": {
+        "description": "Title for the system logs section"
+    },
+    "logsSubtitle": "Recent system activities and events",
+    "@logsSubtitle": {
+        "description": "Subtitle explaining the logs section"
+    },
+    "searchLogsHint": "Search logs...",
+    "@searchLogsHint": {
+        "description": "Hint text in the log search bar"
+    },
+    "noLogsFound": "No logs found.",
+    "@noLogsFound": {
+        "description": "Message shown when no logs match filters"
+    },
+    "systemTime": "System Time",
+    "@systemTime": {
+        "description": "Label for the current server or system time"
+    },
+    "activeMonitoring": "Active Monitoring",
+    "@activeMonitoring": {
+        "description": "Label indicating system is currently monitoring changes"
+    },
+    "serviceActive": "SERVICE ACTIVE",
+    "@serviceActive": {
+        "description": "Status badge text for an active service"
+    },
+    "servicePaused": "SERVICE PAUSED",
+    "@servicePaused": {
+        "description": "Status badge text for a paused service"
+    },
+    "online": "ONLINE",
+    "@online": {
+        "description": "Indicator that a service or record is reachable"
+    },
+    "stopped": "STOPPED",
+    "@stopped": {
+        "description": "Indicator that a service has been manually halted"
+    },
+    "addRecord": "Add Record",
+    "@addRecord": {
+        "description": "Button text to add a new DNS record"
+    },
+    "internetCheck": "Internet Check",
+    "@internetCheck": {
+        "description": "Label for the internet connectivity check process"
+    },
+    "apiPushSync": "API Push Sync",
+    "@apiPushSync": {
+        "description": "Label for the API synchronization process"
+    },
+    "noRecordsFound": "No DNS records found.",
+    "@noRecordsFound": {
+        "description": "Empty state message for the DNS records list"
+    },
+    "noIp": "No IP",
+    "@noIp": {
+        "description": "Shown when an IP address cannot be resolved"
+    },
+    "unknown": "Unknown",
+    "@unknown": {
+        "description": "Generic label for missing or unresolved data"
+    },
+    "updateInterval": "Update Check Interval",
+    "@updateInterval": {
+        "description": "Setting label for the time between sync checks"
+    },
+    "minutes": "Minutes",
+    "@minutes": {
+        "description": "Unit label for time in minutes"
+    },
+    "update": "Update",
+    "@update": {
+        "description": "Generic update action button text"
+    },
+    "everyMinutes": "Every {count} min",
+    "@everyMinutes": {
+        "description": "Displays the frequency of updates",
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
+    "syncAll": "Sync All",
+    "@syncAll": {
+        "description": "Action text to synchronize all records at once"
+    },
+    "sync": "Sync",
+    "@sync": {
+        "description": "Generic sync action text"
+    },
+    "allrightsreserved": "All rights reserved",
+    "@allrightsreserved": {
+        "description": "Standard footer copyright text"
+    },
+    "dnsRecordsTitle": "DNS Records",
+    "@dnsRecordsTitle": {
+        "description": "Main title for the records panel"
+    },
+    "dnsRecordsSubtitle": "Manage hostnames grouped by Zone and Provider",
+    "@dnsRecordsSubtitle": {
+        "description": "Subtitle for the records panel"
+    },
+    "manageZones": "Manage Zones",
+    "@manageZones": {
+        "description": "Button text to open zone management dialog"
+    },
+    "addRecordTooltip": "Add new DNS record",
+    "@addRecordTooltip": {
+        "description": "Tooltip text for the add record button"
+    },
+    "addZoneTooltip": "Add new Zone",
+    "@addZoneTooltip": {
+        "description": "Tooltip text for the add zone button"
+    },
+    "cloudflare": "Cloudflare",
+    "@cloudflare": {
+        "description": "Name of the Cloudflare provider"
+    },
+    "namecheap": "Namecheap",
+    "@namecheap": {
+        "description": "Name of the Namecheap provider"
+    },
+    "soon": "Soon",
+    "@soon": {
+        "description": "Label indicating a feature is coming in the future"
+    },
+    "unassignedZone": "Unassigned Zone",
+    "@unassignedZone": {
+        "description": "Label for records not linked to a specific domain zone"
+    },
+    "cloudflareZonesManagement": "Cloudflare Zones Management",
+    "@cloudflareZonesManagement": {
+        "description": "Title for the zone CRUD dialog"
+    },
+    "addNewZone": "Add New Zone",
+    "@addNewZone": {
+        "description": "Text to trigger the add zone flow"
+    },
+    "close": "Close",
+    "@close": {
+        "description": "Standard close button text"
+    },
+    "addZone": "Add Zone",
+    "@addZone": {
+        "description": "Button text to save a new zone"
+    },
+    "editZone": "Edit Zone",
+    "@editZone": {
+        "description": "Title for editing an existing zone"
+    },
+    "domainNameLabel": "Domain Name",
+    "@domainNameLabel": {
+        "description": "Label for the domain name input"
+    },
+    "cloudflareZoneIdLabel": "Cloudflare Zone ID",
+    "@cloudflareZoneIdLabel": {
+        "description": "Label for the Cloudflare Zone ID input"
+    },
+    "hostnamesLinked": "{count, plural, =1{1 hostname linked to this zone} other{{count} hostnames linked to this zone}}",
+    "@hostnamesLinked": {
+        "description": "Pluralized count of hostnames within a zone",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "cfIdLabel": "CF ID",
+    "@cfIdLabel": {
+        "description": "Abbreviated label for Cloudflare ID"
+    },
+    "accountLabel": "Account",
+    "@accountLabel": {
+        "description": "Label for the provider account linked to a record"
+    },
+    "addCloudflareRecord": "Add Cloudflare Record",
+    "@addCloudflareRecord": {
+        "description": "Title for the add Cloudflare record dialog"
+    },
+    "editCloudflareRecord": "Edit Cloudflare Record",
+    "@editCloudflareRecord": {
+        "description": "Title for editing a Cloudflare record"
+    },
+    "providerLabel": "Provider",
+    "@providerLabel": {
+        "description": "General label for a service provider"
+    },
+    "zoneLabel": "Zone",
+    "@zoneLabel": {
+        "description": "General label for a domain zone"
+    },
+    "hostnameLabel": "Hostname",
+    "@hostnameLabel": {
+        "description": "Label for the hostname/subdomain input"
+    },
+    "dnsRecordIdLabel": "DNS Record ID",
+    "@dnsRecordIdLabel": {
+        "description": "Label for the specific DNS record ID"
+    },
+    "deleteRecordConfirmation": "Delete record {hostname}?",
+    "@deleteRecordConfirmation": {
+        "description": "Confirmation question before deleting a DNS record",
+        "placeholders": {
+            "hostname": {
+                "type": "String"
+            }
+        }
+    },
+    "dnsProvidersSubtitle": "Manage your connected DNS accounts by provider type",
+    "@dnsProvidersSubtitle": {
+        "description": "Subtitle for the providers management panel"
+    },
+    "proxyLabel": "Proxy",
+    "@proxyLabel": {
+        "description": "Short label for proxy status"
+    },
+    "onLabel": "ON",
+    "@onLabel": {
+        "description": "Generic label for active/on status"
+    },
+    "offLabel": "OFF",
+    "@offLabel": {
+        "description": "Generic label for inactive/off status"
+    },
+    "edit": "Edit",
+    "@edit": {
+        "description": "Standard edit action text"
+    },
+    "delete": "Delete",
+    "@delete": {
+        "description": "Standard delete action text"
+    },
+    "providerTypeLabel": "Provider Type",
+    "@providerTypeLabel": {
+        "description": "Label for the type of DNS provider (e.g. Cloudflare)"
+    },
+    "accountNameLabel": "Account Name",
+    "@accountNameLabel": {
+        "description": "Label for the user's custom name for an account"
+    },
+    "apiEmailLabel": "API Email / Login",
+    "@apiEmailLabel": {
+        "description": "Label for the API authentication email"
+    },
+    "apiKeyLabel": "API Key / Token",
+    "@apiKeyLabel": {
+        "description": "Label for the API authentication token"
+    },
+    "defaultProxyLabel": "Default Proxy",
+    "@defaultProxyLabel": {
+        "description": "Label for the default proxy toggle"
+    },
+    "deleteProviderConfirmation": "Delete account {name}?",
+    "@deleteProviderConfirmation": {
+        "description": "Confirmation message before deleting a provider account",
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "copySelected": "Copy Selected",
+    "@copySelected": {
+        "description": "Action text to copy selected logs to clipboard"
+    },
+    "logsSelectedCount": "{count, plural, =1{1 log entry selected} other{{count} log entries selected}}",
+    "@logsSelectedCount": {
+        "description": "Message showing how many logs are currently selected",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "logsCopiedToClipboard": "{count, plural, =1{1 log entry copied to clipboard} other{{count} log entries copied to clipboard}}",
+    "@logsCopiedToClipboard": {
+        "description": "Success message when logs are copied",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "notLoggedIn": "Not logged in",
+    "@notLoggedIn": {
+        "description": "Status text when no user is authenticated"
+    },
+    "logout": "Logout",
+    "@logout": {
+        "description": "Standard logout action text"
+    },
+    "login": "Login",
+    "@login": {
+        "description": "Standard login action text"
+    },
+    "systemDefault": "System Default",
+    "@systemDefault": {
+        "description": "Label for following the operating system theme or language"
+    },
+    "searchLanguageHint": "Search language...",
+    "@searchLanguageHint": {
+        "description": "Placeholder text for language search"
+    },
+    "noLanguagesFound": "No languages found",
+    "@noLanguagesFound": {
+        "description": "Empty state for language search results"
+    },
+    "accountSettings": "Account Settings",
+    "@accountSettings": {
+        "description": "Title for the user profile settings page"
+    },
+    "nicknameLabel": "Nickname",
+    "@nicknameLabel": {
+        "description": "Label for the user display name field"
+    },
+    "nicknameRequired": "Nickname is required",
+    "@nicknameRequired": {
+        "description": "Error message when nickname field is empty"
+    },
+    "emailLabel": "Email Address",
+    "@emailLabel": {
+        "description": "Label for the user email field in profile"
+    },
+    "saveChanges": "Save Changes",
+    "@saveChanges": {
+        "description": "Button text to save profile modifications"
+    },
+    "profileUpdated": "Profile updated successfully!",
+    "@profileUpdated": {
+        "description": "Success message after saving profile changes"
+    },
+    "security": "Security",
+    "@security": {
+        "description": "Title for the security and password section"
+    },
+    "changePassword": "Change Password",
+    "@changePassword": {
+        "description": "Action text to initiate password update"
+    },
+    "currentPasswordLabel": "Current Password",
+    "@currentPasswordLabel": {
+        "description": "Label for verifying current password"
+    },
+    "newPasswordLabel": "New Password",
+    "@newPasswordLabel": {
+        "description": "Label for the new password input"
+    },
+    "confirmNewPasswordLabel": "Confirm New Password",
+    "@confirmNewPasswordLabel": {
+        "description": "Label to re-enter new password"
+    },
+    "passwordsDoNotMatch": "Passwords do not match",
+    "@passwordsDoNotMatch": {
+        "description": "Error message when password confirmation fails"
+    },
+    "passwordRequired": "Please enter your current password to make changes",
+    "@passwordRequired": {
+        "description": "Requirement text for the password field"
+    },
+    "passwordChangedLogout": "Password changed successfully. For your security, please log in again.",
+    "@passwordChangedLogout": {
+        "description": "Notice that the user has been logged out after password update"
+    },
+    "errorTitle": "Error",
+    "@errorTitle": {
+        "description": "Generic title for error alerts"
+    },
+    "usersManagementTitle": "Users Management",
+    "@usersManagementTitle": {
+        "description": "Main title for the admin users panel"
+    },
+    "usersManagementSubtitle": "All registered users currently have full administrative access",
+    "@usersManagementSubtitle": {
+        "description": "Subtitle for the admin users panel"
+    },
+    "registerUser": "Register User",
+    "@registerUser": {
+        "description": "Button text to register a new system admin"
+    },
+    "noUsersRegistered": "No users registered.",
+    "@noUsersRegistered": {
+        "description": "Empty state for the users list"
+    },
+    "verifyIdentity": "Verify Identity",
+    "@verifyIdentity": {
+        "description": "Title for the re-authentication dialog"
+    },
+    "adminPasswordRequired": "Please enter your administrator password to proceed with this sensitive action.",
+    "@adminPasswordRequired": {
+        "description": "Instructions for the re-auth dialog"
+    },
+    "invalidCredentials": "Invalid credentials. Action aborted.",
+    "@invalidCredentials": {
+        "description": "Error message when re-authentication fails"
+    },
+    "verify": "Verify",
+    "@verify": {
+        "description": "Button text to submit identity verification"
+    },
+    "registerNewUser": "Register New User",
+    "@registerNewUser": {
+        "description": "Title for the user registration dialog"
+    },
+    "fullNameLabel": "Full Name",
+    "@fullNameLabel": {
+        "description": "Label for the user's full name"
+    },
+    "initialPasswordLabel": "Initial Password",
+    "@initialPasswordLabel": {
+        "description": "Label for setting the password of a new user"
+    },
+    "newUserNote": "Note: New users will be able to log in immediately with admin rights.",
+    "@newUserNote": {
+        "description": "Disclaimer text in user registration dialog"
+    },
+    "register": "Register",
+    "@register": {
+        "description": "Action text to finalize registration"
+    },
+    "cannotDeleteLastUser": "Cannot delete the last remaining user. Access must be maintained.",
+    "@cannotDeleteLastUser": {
+        "description": "Security error preventing the deletion of the only admin"
+    },
+    "confirmRemoveUser": "Are you sure you want to remove access for {name}?",
+    "@confirmRemoveUser": {
+        "description": "Confirmation question before deleting a user",
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "noEmail": "No email provided",
+    "@noEmail": {
+        "description": "Fallback text when email is missing"
+    },
+    "passwordLabel": "Password",
+    "@passwordLabel": {
+        "description": "Generic label for password fields"
+    },
+    "noName": "No name provided",
+    "@noName": {
+        "description": "Fallback text when user name is missing"
+    },
+    "setupSuperuser": "Setup Superuser",
+    "@setupSuperuser": {
+        "description": "Title for the first-time setup registration screen"
+    },
+    "firstAccountSubtitle": "Create your first account to manage DNS.",
+    "@firstAccountSubtitle": {
+        "description": "Subtitle for the first-time setup screen"
+    },
+    "adminAccountCreated": "Administrative account created!",
+    "@adminAccountCreated": {
+        "description": "Success snackbar message after first-time setup"
+    },
+    "invalidDataRegistration": "Invalid data. Ensure username and email are unique.",
+    "@invalidDataRegistration": {
+        "description": "Error message for invalid user registration data"
+    },
+    "serverError": "Server error",
+    "@serverError": {
+        "description": "Generic label for errors originating on the server"
+    },
+    "passwordTooShort": "Minimum 8 characters",
+    "@passwordTooShort": {
+        "description": "Validation error for short passwords"
+    },
+    "finishSetup": "Finish Setup",
+    "@finishSetup": {
+        "description": "Final button text on the setup screen"
+    },
+    "fieldRequired": "This field is required",
+    "@fieldRequired": {
+        "description": "Standard validation error for empty required fields"
+    },
+    "identityLabel": "Username or Email",
+    "@identityLabel": {
+        "description": "Label for the login identity input"
+    },
+    "serverUnreachable": "Server unreachable. Check your connection.",
+    "@serverUnreachable": {
+        "description": "Error message when the PocketBase server cannot be contacted"
+    },
+    "apiErrorTitle": "Failed to connect to Flared Records API.",
+    "@apiErrorTitle": {
+        "description": "Main heading for the full-screen API error state"
+    },
+    "apiErrorSubtitle": "We're having trouble reaching the server. Please ensure you're connected to the internet and the API server is running correctly.",
+    "@apiErrorSubtitle": {
+        "description": "Detailed explanation for the API error state"
+    },
+    "tryAgain": "Try Again",
+    "@tryAgain": {
+        "description": "Button text to retry a failed operation or reload the app"
+    },
+    "notFoundTitle": "404 - Page Not Found",
+    "@notFoundTitle": {
+        "description": "Heading for the 404 error page"
+    },
+    "notFoundSubtitle": "Oops! The page you are looking for does not exist or has been moved.",
+    "@notFoundSubtitle": {
+        "description": "Explanation text for the 404 error page"
+    },
+    "goToHome": "Go to Home",
+    "@goToHome": {
+        "description": "Action text to return to the dashboard root"
+    },
+    "goBack": "Go Back",
+    "@goBack": {
+        "description": "Action text to return to the previous screen"
+    }
+}
